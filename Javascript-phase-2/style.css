@@ -1,0 +1,21 @@
+.btn{
+    display:flex;
+    border-radius: 50%;
+    padding:5%;
+    margin: 20px;
+}
+.outBtn{
+    display: flex;
+}
+#increment{
+    background-color: rgb(124, 247, 124);
+    border: 0px;
+}
+#decrement{
+    background-color: rgb(251, 6, 6);
+    border: 0px;
+}
+#reset{
+    background-color: rgb(191, 240, 14);
+    border: 0px;
+}
